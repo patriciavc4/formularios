@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularios</title>
+</head>
+<body>
+<h1>Formularios</h1>
+<hr>
+<h3>Restaurante “La bella airosa”</h3>
+<h3>Haz tu reservación</h3>
+<form>
+    <table>
+        <tr>
+            <td>Nombre:</td>
+            <td><input type="text" id="nombre" name="nombre"></td>
+        </tr>
+        <tr>
+            <td>Correo electrónico:</td>
+            <td><input type="email" id="correo" name="correo"></td>
+        </tr>
+
+        <tr>
+            <td>Teléfono:</td>
+            <td><input type="tel" id="telefono" name="telefono"></td>
+        </tr>
+
+        <tr>
+            <td>Fecha de reserva:</td>
+            <td><input type="date" id="fecha" name="fecha"></td>
+        </tr>
+
+        <tr>
+            <td>Franja horaria:</td>
+            <td>
+                <select id="hora" name="hora">
+                <option value="13:00-14:00">13:00 -- 14:00</option>
+                <option value="14:00-15:00">14:00 -- 15:00</option>
+                <option value="15:00-16:00">15:00 -- 16:00</option>
+                <option value="16:00-17:00">16:00 -- 17:00</option>
+                <option value="17:00-18:00">17:00 -- 18:00</option>
+                <option value="18:00-19:00">18:00 -- 19:00</option>
+            </select></td>
+        </tr>
+
+        <tr>
+            <td>Comensales (mín 1, máx 10):</td>
+            <td><input type="number" id="comensales" name="comensales" min="1" max="10"></td>
+        </tr>
+        <tr>
+            <td>Color de mantel:</td>
+            <td><input type="color" id="mantel" name="mantel"></td>
+        </tr>
+        <tr>
+            <td colspan="2">Demandas especiales:</td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                <textarea id="demandas" name="demandas" rows="4" cols="40" placeholder="alergias..."></textarea>
+            </td>
+        </tr>
+        <tr >
+           <td colspan="2"> <button type="submit">Enviar</button></td>
+        </tr>
+    </table>
+</form>
+<hr>
+<h3>Formulario con todos los tipos de input</h3>
+<form>
+    <table>
+        <tr>
+            <td>button</td>
+            <td><input type="button" value="Botón"></td>
+        </tr>
+        <tr>
+            <td>checkbox</td>
+            <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+            <td>color</td>
+            <td><input type="color"></td>
+        </tr>
+        <tr>
+            <td>date</td>
+            <td><input type="date"></td>
+        </tr>
+        <tr>
+            <td>datetime-local</td>
+            <td><input type="datetime-local"></td>
+        </tr>
+        <tr>
+            <td>email</td>
+            <td><input type="email">
+        </td></tr>
+        <tr>
+            <td>file</td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td>hidden</td>
+            <td><input type="hidden" value="oculto">Campo oculto</td>
+        </tr>
+        <tr>
+            <td>image</td>
+            <td><input type="image" src="foto.png" width="50"></td>
+        </tr>
+        <tr>
+            <td>month</td>
+            <td><input type="month"></td>
+        </tr>
+        <tr>
+            <td>number</td>
+            <td><input type="number"></td>
+        </tr>
+        <tr>
+            <td>password</td>
+            <td><input type="password"></td>
+        </tr>
+        <tr>
+            <td>radio</td>
+            <td><input type="radio" id="opcion1" name="opcion" value="1"> Opción 1
+            <input type="radio" id="opcion2" name="opcion" value="2"> Opción 2</td>
+        </tr>
+        <tr>
+            <td>range</td>
+            <td><input type="range"></td>
+        </tr>
+        <tr>
+            <td>reset</td>
+            <td><input type="reset"></td>
+        </tr>
+        <tr>
+            <td>search</td>
+            <td><input type="search"></td>
+        </tr>
+        <tr>
+            <td>submit</td>
+            <td><input type="submit"></td>
+        </tr>
+        <tr>
+            <td>tel</td>
+            <td><input type="tel"></td>
+        </tr>
+        <tr>
+            <td>text</td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>time</td>
+            <td><input type="time"></td>
+        </tr>
+        <tr>
+            <td>url</td>
+            <td><input type="url"></td>
+        </tr>
+        <tr>
+            <td>week</td>
+            <td><input type="week"></td>
+        </tr>
+    </table>
+</form>
+</body>
+</html>
